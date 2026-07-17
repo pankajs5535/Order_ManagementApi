@@ -1,0 +1,4 @@
+Customer (PK: CustomerId) → Order (FK: CustomerId)
+Order (PK: OrderId) → OrderItem (FK: OrderId)
+Product (PK: ProductId) → OrderItem (FK: ProductId)
+Order (PK: OrderId) → Payment (FK: OrderId)

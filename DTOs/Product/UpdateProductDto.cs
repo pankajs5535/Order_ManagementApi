@@ -1,0 +1,8 @@
+﻿namespace Order_ManagementApi.DTOs.Product
+{
+    public class UpdateProductDto
+    {
+        public string Name { get; set; }
+        public decimal Price { get; set; }  
+    }
+}

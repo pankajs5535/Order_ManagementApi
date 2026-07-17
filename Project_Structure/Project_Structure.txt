@@ -1,0 +1,40 @@
+OrderManagementApi
+│
+├── Controllers
+│   ├── OrdersController.cs
+│   ├── CustomersController.cs
+│   └── ProductsController.cs
+│
+├── Data
+│   └── OrderDbContext.cs
+│
+├── Models
+│   ├── Customer.cs
+│   ├── Product.cs
+│   ├── Order.cs
+│   ├── OrderItem.cs
+│   └── Payment.cs
+│
+├── Repositories
+│   ├── ICustomerRepository.cs
+│   ├── IProductRepository.cs
+│   ├── IOrderRepository.cs
+│   ├── CustomerRepository.cs
+│   ├── ProductRepository.cs
+│   └── OrderRepository.cs
+│
+├── Services
+│   ├── ICustomerService.cs
+│   ├── IProductService.cs
+│   ├── IOrderService.cs
+│   ├── CustomerService.cs
+│   ├── ProductService.cs
+│   └── OrderService.cs
+│
+├── DTOs
+│   ├── OrderDto.cs
+│   ├── CreateOrderDto.cs
+│   └── OrderItemDto.cs
+│
+├── Program.cs
+└── appsettings.json
